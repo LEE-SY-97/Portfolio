@@ -1,0 +1,216 @@
+@charset "utf-8";
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: #ddd;
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
+
+}
+body {
+    overflow-x: hidden;
+}
+
+
+
+/* 스크롤바 */
+
+::-webkit-scrollbar-track{
+    background-color: #222;
+}
+::-webkit-scrollbar{
+    width: 1px;
+}
+::-webkit-scrollbar-thumb{
+    /* background-color: #ddd; */
+}
+
+
+@font-face {
+    font-family: 'moderniz';
+    src: url('../font/Moderniz.otf');
+}
+
+
+.button{
+    width: 100%;
+    height: 100vh;
+    background-color: #222;
+    position: relative;
+}
+
+.button a{
+    color: whitesmoke;
+    font-family: 'moderniz';
+    font-size: 2rem;
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%,-50%);
+}
+
+section{
+    width: 100%;
+    height: 100vh;
+    z-index: 9;
+    background-color: #222;
+}
+
+.button a:hover{
+    background-color: whitesmoke;
+    color: #222;
+}
+
+.allwrap{
+    display: none;
+}
+
+/* intro */
+
+.intro{
+    text-align: center;
+    position: relative;
+}
+
+.intro.text{
+    padding-top: 20px;
+    font-size: 45px;
+    font-family: 'moderniz';
+}
+
+.intro.copyright{
+    position: fixed;
+    bottom: 10px; left: 50%;
+    transform: translateX(-50%);
+    z-index: 9999999;
+    font-size: 12px;
+    background-color: rgba(0, 0, 0, 0);
+}
+
+/* me */
+
+.me.wrap{
+    width: 1500px;
+    display: flex;
+    margin: 0 auto;
+}
+.me.wrap .text, .photo{
+    width: 50%;
+}
+
+.me.wrap .photo img{
+    margin: 0 auto;
+}
+
+.skill img{
+    width: 70px;
+}
+
+.me .photo img{
+    width: 650px;
+}
+
+.me.wrap .text{
+    width: 100%;
+    padding: 50px 0 0 150px;
+}
+.me.wrap .text h1{
+    font-size: 40px;
+}
+
+
+
+
+/* slider */
+.banner{
+    position: relative;
+    top: 100px;
+}
+.coffee{
+    width: 85%;
+    height: 700px;
+}
+
+.coffee .swiper-slide{
+    text-align: center;
+    line-height: 500px;
+    background-color: #fff;
+}
+
+.coffee .swiper-pagination-bullet{
+    width: 3px;
+    height: 20px;
+    background-color: #111;
+    border-radius: 1px;
+    opacity: 1;
+
+}
+.coffee .swiper-pagination-bullet-active{
+    background-color: #111;
+    width: 100px;
+}
+
+.swiper-wrapper .swiper-slide.slide1{
+    background: url('../images/꺼비수비대_썸네일.png') no-repeat center/cover;
+}
+
+/* page */
+
+.popup{
+    position: relative;
+}
+
+.page{
+    width: 100%;
+    position: fixed;
+    top: 0; left: 0;
+    display: none;
+}
+.page1{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+}
+
+.pagewrap img{
+    width: 650px;
+    margin-left: 100px;
+}
+
+.explanation {
+    width: 100%;
+    padding: 100px 100px 0;
+    line-height: 35px;
+}
+.explanation h1{
+    margin-bottom: 20px;
+}
+.video {
+    height: 100vh; /* 화면 높이 전체 */
+    /* display: flex; */
+    justify-content: center; /* 가로 가운데 */
+    align-items: center;     /* 세로 가운데 */
+    flex: 1; /* 공간 차지하게 */
+}
+.video iframe{
+    margin: 100px 0 0 0;
+    position: relative;
+}
+
+.exit{
+    position: absolute;
+    bottom: 50px; left: 30px;
+    font-size: 40px;
+    text-align: left;
+    font-weight: bold;
+    font-family: 'moderniz';
+}
+
+.exit:hover{
+    background-color: whitesmoke;
+    color: #222;
+}

@@ -1,0 +1,83 @@
+@charset "utf-8";
+@media screen and (max-width: 1500px){
+    .intro.text {
+        font-size: 2.2rem;
+    }
+    .me.wrap {
+        width: 100%;
+    }
+    .me.wrap .text {
+        padding: 0;
+        padding-left: 5rem;
+    }
+    .me .photo img {
+        width: 600px;
+    }
+
+    .video iframe{
+        width: 700px;
+    }
+    
+}
+@media screen and (max-width: 1024px) {
+    section {
+        height: 90vh;
+    }
+    .me .photo img {
+        width: 500px;
+    }
+    .me.wrap .text {
+        padding-left: 1rem;
+    }
+    .coffee {
+        height: 500px;
+    }
+}
+@media screen and (max-width: 768px) {
+    .intro.text {
+        font-size: 1.5rem;
+    }
+    .me {
+        height: auto;
+    }
+    .me.wrap .photo img {
+        width: 100%;
+    }
+    .me.wrap {
+        flex-direction: column;
+        align-items: center;
+    }
+    .me.wrap .text {
+        padding: 0;
+        text-align: center;
+    }
+    .coffee {
+        height: 400px;
+    }
+    .intro.copyright {
+        width: 100%;
+    }
+
+    .page1{
+        display: block;
+    }
+}
+@media screen and (max-width: 425px) {
+    html {
+        font-size: 13px;
+    }
+    .intro.text {
+        font-size: 1.1rem;
+        padding: 20px 10px;
+    }
+    .me.wrap .text h1 {
+        font-size: 2rem;
+    }
+    .text h2 {
+        margin-bottom: 10px;
+        color: #fff;
+    }
+    .skill img {
+        width: 50px;
+    }
+}
